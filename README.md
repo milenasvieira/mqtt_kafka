@@ -1,4 +1,4 @@
-# Living Lab Platform — Campus Higienópolis UPM
+# Proposta de arquitetura para ingestão e armazenamento de dados open-source para uma plataforma Campus Living Labs
 
 Plataforma de ingestão, processamento e armazenamento de dados IoT para o Living Lab da Universidade Presbiteriana Mackenzie, desenvolvida como parte do projeto de Iniciação Científica (PIBIC).
 
